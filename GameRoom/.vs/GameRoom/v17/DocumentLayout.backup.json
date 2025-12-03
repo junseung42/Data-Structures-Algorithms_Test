@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\GameRoom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD5124F-F54A-483D-9961-2F0674D3D43A}|GameRoom\\GameRoom.vcxproj|C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\GameRoom.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8AD5124F-F54A-483D-9961-2F0674D3D43A}|GameRoom\\GameRoom.vcxproj|solutionrelative:GameRoom\\GameRoom.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD5124F-F54A-483D-9961-2F0674D3D43A}|GameRoom\\GameRoom.vcxproj|C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\GameRoom.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8AD5124F-F54A-483D-9961-2F0674D3D43A}|GameRoom\\GameRoom.vcxproj|solutionrelative:GameRoom\\GameRoom.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD5124F-F54A-483D-9961-2F0674D3D43A}|GameRoom\\GameRoom.vcxproj|C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8AD5124F-F54A-483D-9961-2F0674D3D43A}|GameRoom\\GameRoom.vcxproj|solutionrelative:GameRoom\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\main.cpp",
+              "RelativeDocumentMoniker": "GameRoom\\main.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\main.cpp",
+              "RelativeToolTip": "GameRoom\\main.cpp",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAuwJQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-08T07:22:27.667Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameRoom.h",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\GameRoom.h",
+              "RelativeDocumentMoniker": "GameRoom\\GameRoom.h",
+              "ToolTip": "C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\GameRoom.h",
+              "RelativeToolTip": "GameRoom\\GameRoom.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwDoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-08T07:22:41.554Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameRoom.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\GameRoom.cpp",
+              "RelativeDocumentMoniker": "GameRoom\\GameRoom.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\GameRoom\\GameRoom\\GameRoom.cpp",
+              "RelativeToolTip": "GameRoom\\GameRoom.cpp",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAuwLcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-08T07:22:52.709Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

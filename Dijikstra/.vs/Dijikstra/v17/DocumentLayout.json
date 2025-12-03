@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\Dijikstra.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|solutionrelative:Dijikstra\\Dijikstra.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\Dijikstra.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|solutionrelative:Dijikstra\\Dijikstra.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\PriorityQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|solutionrelative:Dijikstra\\PriorityQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\PriorityQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|solutionrelative:Dijikstra\\PriorityQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4789868-5498-4187-B18D-C762CD6B0B01}|Dijikstra\\Dijikstra.vcxproj|solutionrelative:Dijikstra\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\main.cpp",
+              "RelativeDocumentMoniker": "Dijikstra\\main.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\main.cpp",
+              "RelativeToolTip": "Dijikstra\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-07T10:09:58.133Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dijikstra.h",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\Dijikstra.h",
+              "RelativeDocumentMoniker": "Dijikstra\\Dijikstra.h",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\Dijikstra.h",
+              "RelativeToolTip": "Dijikstra\\Dijikstra.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-07T10:10:20.514Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dijikstra.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\Dijikstra.cpp",
+              "RelativeDocumentMoniker": "Dijikstra\\Dijikstra.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\Dijikstra.cpp",
+              "RelativeToolTip": "Dijikstra\\Dijikstra.cpp",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAYwIAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-07T10:10:24.729Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PriorityQueue.h",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\PriorityQueue.h",
+              "RelativeDocumentMoniker": "Dijikstra\\PriorityQueue.h",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\PriorityQueue.h",
+              "RelativeToolTip": "Dijikstra\\PriorityQueue.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-07T14:05:33.785Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PriorityQueue.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\PriorityQueue.cpp",
+              "RelativeDocumentMoniker": "Dijikstra\\PriorityQueue.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\uCF54\uB529\\Dijikstra\\Dijikstra\\PriorityQueue.cpp",
+              "RelativeToolTip": "Dijikstra\\PriorityQueue.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-07T14:05:57.139Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

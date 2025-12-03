@@ -1,0 +1,8 @@
+﻿  Stack.cpp
+C:\Users\user\Desktop\코딩\자료구조 1번째 시간 문제풀이\자료구조 1번째 시간 문제풀이\Stack.cpp(56,32): warning C4805: '!=': unsafe mix of type 'int' and type 'bool' in operation
+C:\Users\user\Desktop\코딩\자료구조 1번째 시간 문제풀이\자료구조 1번째 시간 문제풀이\Stack.cpp(83,40): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+C:\Users\user\Desktop\코딩\자료구조 1번째 시간 문제풀이\자료구조 1번째 시간 문제풀이\Stack.cpp(112,40): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+C:\Users\user\Desktop\코딩\자료구조 1번째 시간 문제풀이\자료구조 1번째 시간 문제풀이\Stack.cpp(89,1): warning C4715: 'Stack::Push': not all control paths return a value
+C:\Users\user\Desktop\코딩\자료구조 1번째 시간 문제풀이\자료구조 1번째 시간 문제풀이\Stack.cpp(64,1): warning C4715: 'Stack::IsEmpty': not all control paths return a value
+C:\Users\user\Desktop\코딩\자료구조 1번째 시간 문제풀이\자료구조 1번째 시간 문제풀이\Stack.cpp(149,1): warning C4715: 'Stack::Pick': not all control paths return a value
+  자료구조 1번째 시간 문제풀이.vcxproj -> C:\Users\user\Desktop\코딩\자료구조 1번째 시간 문제풀이\x64\Debug\자료구조 1번째 시간 문제풀이.exe

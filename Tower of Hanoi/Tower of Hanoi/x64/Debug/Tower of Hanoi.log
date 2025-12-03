@@ -1,0 +1,3 @@
+﻿  Main.cpp
+C:\Users\user\Desktop\Tower of Hanoi\Tower of Hanoi\Main.cpp(7,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Tower of Hanoi.vcxproj -> C:\Users\user\Desktop\Tower of Hanoi\x64\Debug\Tower of Hanoi.exe

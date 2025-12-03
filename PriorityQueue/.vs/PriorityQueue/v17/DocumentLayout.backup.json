@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\PriorityQueue\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FBE4F6F-125F-4D5A-B833-D8618C0166E8}|PriorityQueue\\PriorityQueue.vcxproj|C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FBE4F6F-125F-4D5A-B833-D8618C0166E8}|PriorityQueue\\PriorityQueue.vcxproj|solutionrelative:PriorityQueue\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FBE4F6F-125F-4D5A-B833-D8618C0166E8}|PriorityQueue\\PriorityQueue.vcxproj|C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\PriorityQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FBE4F6F-125F-4D5A-B833-D8618C0166E8}|PriorityQueue\\PriorityQueue.vcxproj|solutionrelative:PriorityQueue\\PriorityQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FBE4F6F-125F-4D5A-B833-D8618C0166E8}|PriorityQueue\\PriorityQueue.vcxproj|C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\PriorityQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7FBE4F6F-125F-4D5A-B833-D8618C0166E8}|PriorityQueue\\PriorityQueue.vcxproj|solutionrelative:PriorityQueue\\PriorityQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\Main.cpp",
+              "RelativeDocumentMoniker": "PriorityQueue\\Main.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\Main.cpp",
+              "RelativeToolTip": "PriorityQueue\\Main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-14T11:18:01.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PriorityQueue.h",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\PriorityQueue.h",
+              "RelativeDocumentMoniker": "PriorityQueue\\PriorityQueue.h",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\PriorityQueue.h",
+              "RelativeToolTip": "PriorityQueue\\PriorityQueue.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-14T11:18:22.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PriorityQueue.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\PriorityQueue.cpp",
+              "RelativeDocumentMoniker": "PriorityQueue\\PriorityQueue.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PriorityQueue\\PriorityQueue\\PriorityQueue.cpp",
+              "RelativeToolTip": "PriorityQueue\\PriorityQueue.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-14T11:18:46.011Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

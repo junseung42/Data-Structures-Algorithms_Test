@@ -1,0 +1,3 @@
+﻿  Main.cpp
+C:\Users\user\Desktop\Merge sort\Merge sort\Main.cpp(10,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Merge sort.vcxproj -> C:\Users\user\Desktop\Merge sort\x64\Debug\Merge sort.exe

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Insert Sort\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2648CF7-223A-42F0-A53C-D5EE504624FB}|Insert Sort\\Insert Sort.vcxproj|C:\\Users\\user\\Desktop\\Insert Sort\\Insert Sort\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B2648CF7-223A-42F0-A53C-D5EE504624FB}|Insert Sort\\Insert Sort.vcxproj|solutionrelative:Insert Sort\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Insert Sort\\Insert Sort\\Main.cpp",
+              "RelativeDocumentMoniker": "Insert Sort\\Main.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Insert Sort\\Insert Sort\\Main.cpp",
+              "RelativeToolTip": "Insert Sort\\Main.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwDIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-11T11:54:17.204Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

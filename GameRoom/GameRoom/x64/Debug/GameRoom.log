@@ -1,0 +1,6 @@
+﻿  GameRoom.cpp
+C:\Users\user\Desktop\GameRoom\GameRoom\GameRoom.cpp(183,22): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\user\Desktop\GameRoom\GameRoom\GameRoom.cpp(78,1): warning C4715: 'GameRoom::DelUser': not all control paths return a value
+C:\Users\user\Desktop\GameRoom\GameRoom\GameRoom.cpp(128,1): warning C4715: 'GameRoom::GetMasterUserInfo': not all control paths return a value
+C:\Users\user\Desktop\GameRoom\GameRoom\GameRoom.cpp(171,1): warning C4715: 'GameRoom::BanUser': not all control paths return a value
+  GameRoom.vcxproj -> C:\Users\user\Desktop\GameRoom\x64\Debug\GameRoom.exe

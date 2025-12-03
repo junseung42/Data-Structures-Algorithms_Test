@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\user\Desktop\Selection Sort\Selection Sort\main.cpp(9,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Selection Sort.vcxproj -> C:\Users\user\Desktop\Selection Sort\x64\Debug\Selection Sort.exe

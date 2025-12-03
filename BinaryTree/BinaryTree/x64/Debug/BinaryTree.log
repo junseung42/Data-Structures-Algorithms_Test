@@ -1,0 +1,10 @@
+﻿  BinaryTree.cpp
+C:\Users\user\Desktop\코딩\BinaryTree\BinaryTree\BinaryTree.cpp(188,17): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\user\Desktop\코딩\BinaryTree\BinaryTree\BinaryTree.cpp(197,17): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\user\Desktop\코딩\BinaryTree\BinaryTree\BinaryTree.cpp(206,17): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\user\Desktop\코딩\BinaryTree\BinaryTree\BinaryTree.cpp(218,17): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\user\Desktop\코딩\BinaryTree\BinaryTree\BinaryTree.cpp(233,17): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\user\Desktop\코딩\BinaryTree\BinaryTree\BinaryTree.cpp(242,17): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\user\Desktop\코딩\BinaryTree\BinaryTree\BinaryTree.cpp(251,17): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\user\Desktop\코딩\BinaryTree\BinaryTree\BinaryTree.cpp(263,17): warning C4553: '==': result of expression not used; did you intend '='?
+  BinaryTree.vcxproj -> C:\Users\user\Desktop\코딩\BinaryTree\x64\Debug\BinaryTree.exe
